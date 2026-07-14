@@ -1,0 +1,368 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Trimurti Arts, Commerce, and Science College - A premier educational institution offering quality higher education.">
+    <meta name="keywords" content="college, education, arts, commerce, science, admissions">
+    <meta name="author" content="Trimurti College">
+    <meta name="theme-color" content="#D32F2F">
+    
+    <!-- Open Graph Tags -->
+    <meta property="og:title" content="Trimurti College - Premier Higher Education">
+    <meta property="og:description" content="Trimurti Arts, Commerce, and Science College offering quality education">
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://trimurtiacscn.com">
+    
+    <title>Trimurti College | Premium Higher Education</title>
+    
+    <!-- Stylesheets -->
+    <link rel="stylesheet" href="assets/css/styles.css">
+    <link rel="stylesheet" href="assets/css/animations.css">
+    <link rel="stylesheet" href="assets/css/responsive.css">
+    
+    <!-- Preload critical assets -->
+    <link rel="preload" as="image" href="assets/images/hero/hero-bg.jpg">
+    <link rel="preload" as="font" href="assets/fonts/system-fonts.css">
+</head>
+<body>
+    <!-- Skip to content link for accessibility -->
+    <a href="#main-content" class="skip-link">Skip to main content</a>
+    
+    <!-- Loading Animation -->
+    <div id="loading-screen" class="loading-screen">
+        <div class="loading-spinner"></div>
+        <p>Loading...</p>
+    </div>
+
+    <!-- Navigation -->
+    <nav class="navbar" aria-label="Primary navigation">
+        <div class="navbar-container">
+            <!-- Logo -->
+            <div class="navbar-brand">
+                <a href="#" class="logo" aria-label="Trimurti College Home">
+                    <span class="logo-text">TRIMURTI</span>
+                    <span class="logo-tagline">College</span>
+                </a>
+            </div>
+
+            <!-- Menu Toggle (Mobile) -->
+            <button class="menu-toggle" id="menu-toggle" aria-label="Toggle navigation menu" aria-expanded="false">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+
+            <!-- Menu Items -->
+            <ul class="nav-menu" id="nav-menu" role="navigation">
+                <li><a href="#home" class="nav-link">Home</a></li>
+                <li><a href="pages/about.html" class="nav-link">About</a></li>
+                <li><a href="pages/departments.html" class="nav-link">Departments</a></li>
+                <li><a href="pages/admissions.html" class="nav-link">Admissions</a></li>
+                <li><a href="pages/academics.html" class="nav-link">Academics</a></li>
+                <li><a href="pages/facilities.html" class="nav-link">Facilities</a></li>
+                <li><a href="pages/gallery.html" class="nav-link">Gallery</a></li>
+                <li><a href="pages/contact.html" class="nav-link contact-btn">Contact</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- Main Content -->
+    <main id="main-content" role="main">
+        <!-- Hero Section -->
+        <section id="home" class="hero" aria-label="Hero section">
+            <div class="hero-bg">
+                <img src="assets/images/hero/hero-bg.jpg" alt="College campus" loading="lazy">
+                <div class="hero-overlay"></div>
+            </div>
+            <div class="hero-content">
+                <h1 class="hero-title animate-fade-in">Welcome to Trimurti College</h1>
+                <p class="hero-subtitle animate-fade-in">Excellence in Education, Excellence in Character</p>
+                <div class="hero-cta">
+                    <a href="pages/admissions.html" class="btn btn-primary animate-fade-in" aria-label="Apply for admissions">Apply Now</a>
+                    <a href="pages/about.html" class="btn btn-secondary animate-fade-in" aria-label="Learn more about our college">Learn More</a>
+                </div>
+            </div>
+            <div class="hero-scroll">
+                <span>Scroll to explore</span>
+                <svg viewBox="0 0 24 24" aria-hidden="true">
+                    <path d="M12 16.5v-9m0 0l-3 3m3-3l3 3M7 19.5h10"/>
+                </svg>
+            </div>
+        </section>
+
+        <!-- Quick Stats Section -->
+        <section class="stats-section" aria-label="College statistics">
+            <div class="container">
+                <h2 class="section-title scroll-reveal">Why Choose Trimurti?</h2>
+                <div class="stats-grid">
+                    <div class="stat-card scroll-reveal" data-delay="0.1s">
+                        <div class="stat-number">25+</div>
+                        <div class="stat-label">Years of Excellence</div>
+                    </div>
+                    <div class="stat-card scroll-reveal" data-delay="0.2s">
+                        <div class="stat-number">5000+</div>
+                        <div class="stat-label">Happy Alumni</div>
+                    </div>
+                    <div class="stat-card scroll-reveal" data-delay="0.3s">
+                        <div class="stat-number">100+</div>
+                        <div class="stat-label">Expert Faculty</div>
+                    </div>
+                    <div class="stat-card scroll-reveal" data-delay="0.4s">
+                        <div class="stat-number">98%</div>
+                        <div class="stat-label">Placement Rate</div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Features Section -->
+        <section class="features-section" aria-label="Key features">
+            <div class="container">
+                <h2 class="section-title scroll-reveal">Our Strengths</h2>
+                <div class="features-grid">
+                    <div class="feature-card scroll-reveal" data-delay="0.1s">
+                        <div class="feature-icon">
+                            <svg viewBox="0 0 24 24" aria-hidden="true">
+                                <path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm-2 15l-5-5 1.41-1.41L10 14.17l7.59-7.59L19 8l-9 9z"/>
+                            </svg>
+                        </div>
+                        <h3>Quality Education</h3>
+                        <p>World-class curriculum designed to meet industry standards and prepare students for success.</p>
+                    </div>
+
+                    <div class="feature-card scroll-reveal" data-delay="0.2s">
+                        <div class="feature-icon">
+                            <svg viewBox="0 0 24 24" aria-hidden="true">
+                                <path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm-2 15l-5-5 1.41-1.41L10 14.17l7.59-7.59L19 8l-9 9z"/>
+                            </svg>
+                        </div>
+                        <h3>Expert Faculty</h3>
+                        <p>Highly qualified and experienced faculty members dedicated to student success and growth.</p>
+                    </div>
+
+                    <div class="feature-card scroll-reveal" data-delay="0.3s">
+                        <div class="feature-icon">
+                            <svg viewBox="0 0 24 24" aria-hidden="true">
+                                <path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm-2 15l-5-5 1.41-1.41L10 14.17l7.59-7.59L19 8l-9 9z"/>
+                            </svg>
+                        </div>
+                        <h3>Modern Facilities</h3>
+                        <p>State-of-the-art laboratories, library, sports complex, and digital infrastructure.</p>
+                    </div>
+
+                    <div class="feature-card scroll-reveal" data-delay="0.4s">
+                        <div class="feature-icon">
+                            <svg viewBox="0 0 24 24" aria-hidden="true">
+                                <path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm-2 15l-5-5 1.41-1.41L10 14.17l7.59-7.59L19 8l-9 9z"/>
+                            </svg>
+                        </div>
+                        <h3>Career Development</h3>
+                        <p>Comprehensive placement assistance and career guidance to ensure student success.</p>
+                    </div>
+
+                    <div class="feature-card scroll-reveal" data-delay="0.5s">
+                        <div class="feature-icon">
+                            <svg viewBox="0 0 24 24" aria-hidden="true">
+                                <path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm-2 15l-5-5 1.41-1.41L10 14.17l7.59-7.59L19 8l-9 9z"/>
+                            </svg>
+                        </div>
+                        <h3>Community Focus</h3>
+                        <p>Strong focus on character building and social responsibility through various programs.</p>
+                    </div>
+
+                    <div class="feature-card scroll-reveal" data-delay="0.6s">
+                        <div class="feature-icon">
+                            <svg viewBox="0 0 24 24" aria-hidden="true">
+                                <path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm-2 15l-5-5 1.41-1.41L10 14.17l7.59-7.59L19 8l-9 9z"/>
+                            </svg>
+                        </div>
+                        <h3>Holistic Development</h3>
+                        <p>Balanced approach to academics, sports, arts, and cultural activities.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Departments Section -->
+        <section class="departments-section" aria-label="Academic departments">
+            <div class="container">
+                <h2 class="section-title scroll-reveal">Our Departments</h2>
+                <p class="section-subtitle scroll-reveal">Offering excellence across multiple streams</p>
+                <div class="departments-grid">
+                    <div class="dept-card scroll-reveal" data-delay="0.1s">
+                        <div class="dept-header">
+                            <h3>Arts</h3>
+                        </div>
+                        <div class="dept-content">
+                            <p>Liberal arts education focusing on humanities, languages, and social sciences.</p>
+                            <ul class="dept-list">
+                                <li>English Literature</li>
+                                <li>History</li>
+                                <li>Political Science</li>
+                                <li>Psychology</li>
+                            </ul>
+                            <a href="pages/departments.html" class="btn-link">Explore →</a>
+                        </div>
+                    </div>
+
+                    <div class="dept-card scroll-reveal" data-delay="0.2s">
+                        <div class="dept-header">
+                            <h3>Commerce</h3>
+                        </div>
+                        <div class="dept-content">
+                            <p>Business and financial education for aspiring entrepreneurs and professionals.</p>
+                            <ul class="dept-list">
+                                <li>Accounting</li>
+                                <li>Business Studies</li>
+                                <li>Economics</li>
+                                <li>Finance</li>
+                            </ul>
+                            <a href="pages/departments.html" class="btn-link">Explore →</a>
+                        </div>
+                    </div>
+
+                    <div class="dept-card scroll-reveal" data-delay="0.3s">
+                        <div class="dept-header">
+                            <h3>Science</h3>
+                        </div>
+                        <div class="dept-content">
+                            <p>Advanced scientific education with modern labs and research facilities.</p>
+                            <ul class="dept-list">
+                                <li>Physics</li>
+                                <li>Chemistry</li>
+                                <li>Biology</li>
+                                <li>Mathematics</li>
+                            </ul>
+                            <a href="pages/departments.html" class="btn-link">Explore →</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Announcements Section -->
+        <section class="announcements-section" aria-label="News and announcements">
+            <div class="container">
+                <h2 class="section-title scroll-reveal">Latest News & Updates</h2>
+                <div class="announcements-grid">
+                    <article class="announcement-card scroll-reveal" data-delay="0.1s">
+                        <div class="announcement-date">15 Jul 2026</div>
+                        <h3>Admissions Open for 2026-27</h3>
+                        <p>We are thrilled to announce that admissions for the academic year 2026-27 are now open for all streams.</p>
+                        <a href="pages/admissions.html" class="read-more">Read More →</a>
+                    </article>
+
+                    <article class="announcement-card scroll-reveal" data-delay="0.2s">
+                        <div class="announcement-date">10 Jul 2026</div>
+                        <h3>New Scholarship Program Launched</h3>
+                        <p>A new merit-based scholarship program has been launched to support talented students financially.</p>
+                        <a href="pages/admissions.html" class="read-more">Read More →</a>
+                    </article>
+
+                    <article class="announcement-card scroll-reveal" data-delay="0.3s">
+                        <div class="announcement-date">05 Jul 2026</div>
+                        <h3>Campus Infrastructure Upgrade</h3>
+                        <p>New state-of-the-art science laboratories and computer facilities have been inaugurated.</p>
+                        <a href="pages/facilities.html" class="read-more">Read More →</a>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <!-- CTA Section -->
+        <section class="cta-section" aria-label="Call to action">
+            <div class="container">
+                <h2 class="scroll-reveal">Ready to Start Your Journey?</h2>
+                <p class="scroll-reveal">Join thousands of successful students who have shaped their future with Trimurti College</p>
+                <div class="cta-buttons scroll-reveal">
+                    <a href="pages/admissions.html" class="btn btn-primary-lg">Apply Now</a>
+                    <a href="pages/contact.html" class="btn btn-secondary-lg">Get In Touch</a>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer" role="contentinfo">
+        <div class="footer-content">
+            <div class="container">
+                <div class="footer-grid">
+                    <!-- About Footer -->
+                    <div class="footer-section">
+                        <h4>About Trimurti</h4>
+                        <p>Trimurti Arts, Commerce, and Science College is committed to providing quality higher education and holistic development of students.</p>
+                        <div class="social-links">
+                            <a href="#" aria-label="Facebook">f</a>
+                            <a href="#" aria-label="Twitter">𝕏</a>
+                            <a href="#" aria-label="Instagram">📷</a>
+                            <a href="#" aria-label="LinkedIn">in</a>
+                        </div>
+                    </div>
+
+                    <!-- Quick Links -->
+                    <div class="footer-section">
+                        <h4>Quick Links</h4>
+                        <ul>
+                            <li><a href="pages/about.html">About Us</a></li>
+                            <li><a href="pages/departments.html">Departments</a></li>
+                            <li><a href="pages/admissions.html">Admissions</a></li>
+                            <li><a href="pages/academics.html">Academics</a></li>
+                        </ul>
+                    </div>
+
+                    <!-- Academic Links -->
+                    <div class="footer-section">
+                        <h4>Academics</h4>
+                        <ul>
+                            <li><a href="pages/academics.html">Programs</a></li>
+                            <li><a href="pages/facilities.html">Facilities</a></li>
+                            <li><a href="pages/gallery.html">Gallery</a></li>
+                            <li><a href="#">Placements</a></li>
+                        </ul>
+                    </div>
+
+                    <!-- Contact Info -->
+                    <div class="footer-section">
+                        <h4>Contact Us</h4>
+                        <p>
+                            <strong>Address:</strong><br>
+                            Trimurti Nagar, Wardha<br>
+                            Maharashtra, India
+                        </p>
+                        <p>
+                            <strong>Phone:</strong><br>
+                            <a href="tel:+919876543210">+91 98765 43210</a>
+                        </p>
+                        <p>
+                            <strong>Email:</strong><br>
+                            <a href="mailto:contact@trimurtiacscn.com">contact@trimurtiacscn.com</a>
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Footer Bottom -->
+        <div class="footer-bottom">
+            <div class="container">
+                <p>&copy; 2026 Trimurti Arts, Commerce, and Science College. All rights reserved.</p>
+                <div class="footer-bottom-links">
+                    <a href="#">Privacy Policy</a>
+                    <a href="#">Terms of Service</a>
+                    <a href="#">Cookie Policy</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Back to Top Button -->
+    <button id="back-to-top" class="back-to-top" aria-label="Back to top" title="Back to top"></button>
+
+    <!-- Scripts -->
+    <script src="assets/js/main.js" defer></script>
+    <script src="assets/js/navigation.js" defer></script>
+    <script src="assets/js/animations.js" defer></script>
+    <script src="assets/js/form.js" defer></script>
+</body>
+</html>
